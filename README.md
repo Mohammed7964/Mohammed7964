@@ -8,6 +8,10 @@
   <a href="https://profile.intra.42.fr/users/mel-badd"><b>42 Intra — mel-badd</b></a>
 </p>
 
+<p align="center">
+  <a href="https://profile.intra.42.fr/users/mel-badd"><img src="./assets/42-card.svg" alt="42 cursus — mel-badd — level 11 (59%)" width="100%"></a>
+</p>
+
 ## A little about me
 
 I'm **Mohammed**, a full-stack developer in training at [1337 Coding School](https://1337.ma), part of the **42 Network**.
@@ -64,14 +68,19 @@ A multi-tenant CRM for real-estate agencies with an AI WhatsApp assistant that a
 
 ## 🧱 42 projects
 
-| Project | Stack | What it is |
-|---|---|---|
-| **ft_irc** | C++98 | IRC server — non-blocking sockets with `poll()`, channels, operator modes |
-| **minishell** | C | Bash-like shell — parser, pipes, redirections, heredoc, signals, built-ins |
-| **Inception** | Docker | Nginx (TLS) + WordPress/PHP-FPM + MariaDB, each in its own container |
-| **cub3D** | C | Raycasting 3D engine with textures and map validation |
-| **C++ Modules 00–09** | C++ | OOP, templates, STL containers and algorithms |
-| **libft** | C | My own C standard library, reused across projects |
+| Project | Stack | What it is | Mark |
+|---|---|---|:---:|
+| **ft_irc** | C++98 | IRC server — non-blocking sockets with `poll()`, channels, operator modes | ✅ |
+| **Inception** | Docker | Nginx (TLS) + WordPress/PHP-FPM + MariaDB, each in its own container | ✅ |
+| **cub3D** | C | Raycasting 3D engine with textures and map validation | ✅ |
+| **minishell** | C | Bash-like shell — parser, pipes, redirections, heredoc, signals, built-ins | 101 |
+| **Philosophers** | C | Dining philosophers — threads, mutexes, deadlock-free scheduling | 100 |
+| **C++ Modules 00–09** | C++ | OOP, templates, STL containers and algorithms | 100 |
+| **push_swap** | C | Sorting with two stacks and a minimal number of operations | 125 |
+| **Born2beroot** | Linux | Hardened Debian VM — LVM, UFW, SSH, sudo policy, monitoring script | 125 |
+| **get_next_line** | C | Read a file line by line with a static buffer | 125 |
+| **ft_printf** | C | My own `printf` with variadic arguments | 100 |
+| **libft** | C | My own C standard library, reused across projects | 125 |
 
 ---
 
